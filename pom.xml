@@ -16,7 +16,7 @@
     <packaging>pom</packaging>
 
     <properties>
-        <java.runtime.version>21.0.13+11</java.runtime.version>
+        <java.runtime.version>21.0.14+7</java.runtime.version>
     </properties>
 
     <build>
