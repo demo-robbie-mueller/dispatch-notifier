@@ -15,6 +15,26 @@
     </modules>
     <packaging>pom</packaging>
 
+    <properties>
+        <java.runtime.version>21.0.13_11</java.runtime.version>
+    </properties>
+
+    <build>
+        <plugins>
+            <plugin>
+                <!-- Builds the runtime container image; the base image is the Java runtime in production -->
+                <groupId>com.google.cloud.tools</groupId>
+                <artifactId>jib-maven-plugin</artifactId>
+                <version>3.4.4</version>
+                <configuration>
+                    <from>
+                        <image>eclipse-temurin:${java.runtime.version}-jre</image>
+                    </from>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
 
     <licenses>
         <license>
